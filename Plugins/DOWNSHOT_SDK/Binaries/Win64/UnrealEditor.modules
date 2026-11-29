@@ -1,0 +1,8 @@
+{
+	"BuildId": "55116800",
+	"Modules": 
+	{
+		"DOWNSHOT_SDK_Editor": "UnrealEditor-DOWNSHOT_SDK_Editor.dll",
+		"DOWNSHOT_SDK_Runtime": "UnrealEditor-DOWNSHOT_SDK_Runtime.dll"
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"Module.DOWNSHOT_SDK_Runtime.cpp.obj",
+		"DOWNSHOT_SDK_Runtime.cpp.obj",
+		"Spawnable.cpp.obj"
+	],
+	"ToolChainVersion": "14.51.36256"
+}

@@ -1,0 +1,16 @@
+{
+	"OutputFiles": [
+		"../../../a/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/Module.DOWNSHOT_SDK_Runtime.cpp.o",
+		"../../../a/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/Module.DOWNSHOT_SDK_Runtime.cpp.o",
+		"../../../x/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/Module.DOWNSHOT_SDK_Runtime.cpp.o",
+		"../../../x/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/Module.DOWNSHOT_SDK_Runtime.cpp.o",
+		"../../../a/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/DOWNSHOT_SDK_Runtime.cpp.o",
+		"../../../a/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/Spawnable.cpp.o",
+		"../../../a/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/DOWNSHOT_SDK_Runtime.cpp.o",
+		"../../../a/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/Spawnable.cpp.o",
+		"../../../x/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/DOWNSHOT_SDK_Runtime.cpp.o",
+		"../../../x/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/Spawnable.cpp.o",
+		"../../../x/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/DOWNSHOT_SDK_Runtime.cpp.o",
+		"../../../x/UnrealGame/Shipping/DOWNSHOT_SDK_Runtime/Spawnable.cpp.o"
+	]
+}

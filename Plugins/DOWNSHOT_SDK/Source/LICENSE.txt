@@ -1,0 +1,7 @@
+Copyright (c) 2026 CMVR Game Studios LLC
+
+All rights reserved.
+
+You may view this code for educational or evaluative purposes only.
+You may not use, copy, modify, distribute, or include this code
+in any project without explicit written permission.
