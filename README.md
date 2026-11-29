@@ -1,5 +1,9 @@
 # BWP-Dependency-Kit
-Project for creating custom DOWNSHOT guns with Butler's Weapon Pack's gun system
 <p align="center">
-    <img src="https://github.com/Butlertron9000/BWP-Dependency-Kit/raw/main/Thumbnail" width="380">
+    <img src="https://github.com/Butlertron9000/BWP-Dependency-Kit/blob/main/Thumbnail.png?raw=true" width="720">
 </p>
+<p align="center">Template UE project for creating custom DOWNSHOT guns with the BWP gun system</p>
+
+## How to use
+Watch the following video for a tutorial on how to use this project:
+no video yet lol
