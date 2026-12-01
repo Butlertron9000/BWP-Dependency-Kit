@@ -6,4 +6,4 @@
 
 ## How to use
 Watch the following video for a tutorial on how to use this project:
-no video yet lol
+https://www.youtube.com/watch?v=aGK1wspGe4I
